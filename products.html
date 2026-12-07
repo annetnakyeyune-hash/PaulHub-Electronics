@@ -1,0 +1,77 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Our Products - PaulHub</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <header>
+        <h1><b>Our Products</b></h1>
+        <p>Explore our electronics collection.</p>
+    </header>
+
+    <nav>
+        <a href="index.html" >Home</a>
+        <a href="products.html ">Products</a>
+        <a href="about.html" >About Us</a>
+        <a href="contact.html" >Contact</a>
+    </nav>
+
+    <h2>Available Products</h2>
+    <section class="products">
+        <div class="product-card">
+            <img src="images/smartphone.jpg" alt="smartphone">
+            <h3>Smartphones</h3>
+            <p>Discover modern smartphones.</p>
+            <p>Price: UGX 500,000</p>
+            <button class="add-cart"
+                data-name="Smartphone"
+                data-price="500000">
+                Add to cart
+            </button>
+        </div>
+        <div class="product-card">
+            <img src="images/laptop.jpg" alt="laptops">
+            <h3>Laptops</h3>
+            <p>Find computers for study and work.</p>
+            <p>Price: UGX 1,500,000</p>
+            <button class ="add-cart"
+                data-name="Laptop"
+                data-price="1500000">
+                Add to cart
+            </button>
+        </div>
+         <div class="product-card">
+            <img src="images/tv.jpg" alt="Televisions">
+            <h3>Televisions</h3>
+            <p>Enjoy quality entertainment.</p>
+            <p>Price: UGX 800,000</p>
+            <button class="add-cart"
+                data-name="Television"
+                data-price="800000">
+                Add to cart
+            </button>
+        </div>
+        <div class="product-card">
+            <img src="images/accessories.jpg" alt="Accessories">
+            <h3>Accessories</h3>
+            <p>chargers, headsets, flashdrives, phonecases and more.</p> 
+        </div>
+    </section>
+
+    <section class="cart">
+        <h2>Shopping Cart</h2>
+        <p>Items: <span id="cart-count">0</span></p>
+        <div id="cart-items"></div>
+         <h3>Total: UGX <span id="cart-total">0</span></h3>
+    </section>
+
+    <footer>
+        <p><i>&copy;2026 PaulHub Electronics.</i></p>
+        <p><i>Designed by Nakyeyune Annet_2026-B071-11849</i></p>
+    </footer>
+    <script src="script.js"></script>
+</body>
+</html>
